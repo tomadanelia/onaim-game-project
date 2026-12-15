@@ -1,54 +1,18 @@
-# Pixi.js Board Game
+# Star Hop
 
-A fun, interactive board game built with Pixi.js, TypeScript, and Vite. Players spin dice to move around the board, collect prizes, and enter exciting bonus rounds. The game features smooth animations, sound effects, and a dynamic UI.
-# Bonus round activates on 5th square there is screen of it
-![bonus round screen](/assets/images/defaults/screenshot.png) 
+A points-only arcade board game for keyboard, mouse, and touch. Roll a die, hop clockwise around 16 tiles, and try to beat your best score in 10 rolls. The fifth tile awards 500 points and three extra double-point rolls. A bonus cannot trigger another bonus.
 
-## Features
+Press Space or use the Roll dice button. The question mark opens the rules. Sound preference and best score stay in browser storage when available. Refreshing starts a new run.
 
--   **Dynamic Game Board:** A 16-square board with start, prize, and bonus squares.
--   **Player Movement:** Smooth player token animation using GSAP.
--   **Visual Dice Roll:** An animated dice roll appears on every spin to show the result.
--   **Bonus Round:** Land on the bonus square to enter a special mode with higher prizes and free spins.
--   **Interactive UI:** A clean HTML/CSS interface for managing bets, viewing balance, and spinning.
--   **Sound Effects:** Audio feedback for key actions like rolling, collecting prizes, and entering bonus mode.
--   **Mock Backend:** A simple mock backend simulates API responses for game data and spin results, allowing for easy testing via a URL query parameter (`?mock=true`).
+## Run locally
 
-## Technology Stack
+Use Node 22.13 or newer. Install with `npm ci`, then start Vite with `npm run dev`. Run `npm test` for the movement and scoring tests and `npm run build` for the production bundle in `dist`.
 
--   **Rendering Engine:** [Pixi.js](https://pixijs.com/)
--   **Build Tool:** [Vite](https://vitejs.dev/)
--   **Language:** [TypeScript](https://www.typescriptlang.org/)
--   **Animation:** [GSAP (GreenSock Animation Platform)](https://greensock.com/gsap/)
+## Structure
 
-## Prerequisites
+- `src/game.ts` defines the path, rewards and turn rules.
+- `src/main.ts` connects the UI, movement, audio and score.
+- `src/dice.ts` animates the 3D die with GSAP.
+- `src/astro.svg` has separate limbs for jumping. The painted sky in `src/night-sky.webp`, SVG illustrations and fonts are bundled locally.
 
-Before you begin, ensure you have the following installed on your machine:
--   [Node.js](https://nodejs.org/) (v18.x or later recommended)
--   [npm](https://www.npmjs.com/) (comes with Node.js) or another package manager like [Yarn](https://yarnpkg.com/) or [pnpm](https://pnpm.io/).
-
-## Installation
-
-1.  **Clone the repository:**
-    ```bash
-    git clone https://your-repository-url.git
-    ```
-    (Replace `https://your-repository-url.git` with the actual URL of your Git repository)
-
-2.  **Navigate to the project directory:**
-    ```bash
-    cd your-project-directory
-    ```
-
-3.  **Install the dependencies:**
-    ```bash
-    npm install
-    ```
-    This command will download and install all the necessary packages defined in `package.json`.
-
-## Running the Project
-
-To run the game in a local development environment, use the following command:
-
-```bash
-npm run dev
+The game is standalone. It requires no API or player account. Vite excludes the original art archive in `public` from the build.

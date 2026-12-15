@@ -1,49 +1,60 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="/src/style.css">
-    <title>onaim-game</title>
-  </head>
-  <body>
-      <div id="ui-container">
-         
-            <div id="balance-display">
-              Balance: $<span id="balance">0</span>
-           </div>
-          
-         
-
-           <div id="bets_and_spins">
- 
-             <div id="spin_freeSpin">
-                <button id="spin-button">SPIN</button>
-             
-                
-             </div>
-
-
-        <div class="bet-selector">
-  <button class="arrow-btn" id="decreaseBtn">
-    <div class="arrow arrow-left"></div>
-  </button>
-  
-  <div class="bet-text">Bet: <span id="betValue">1</span></div>
-  
-  <button class="arrow-btn" id="increaseBtn">
-    <div class="arrow arrow-right"></div>
-  </button>
-</div>
- <div id="free-spins-display" style="display: none;">
-                  Free Spins: <span id="free-spins">0</span>
-                 </div>
-          </div>
-    
-    
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#101440" />
+  <link rel="icon" href="/src/star.svg">
+  <title>Star Hop · Onaim</title>
+</head>
+<body>
+  <div class="sky" aria-hidden="true"></div>
+  <header>
+    <h1><img src="/src/star.svg" alt="">Star <span>Hop</span></h1>
+    <section class="hud" aria-label="Run stats">
+      <div><img src="/src/star.svg" alt=""><span>Score<strong id="score">0</strong></span></div>
+      <div><svg viewBox="0 0 48 48" fill="#ffae20" stroke="#e4801a" stroke-width="2" stroke-linejoin="round" aria-hidden="true">
+        <path fill="none" stroke="#ffc946" stroke-width="4" d="M14 10H4Q4 25 17 24M34 10H44Q44 25 31 24"/>
+        <path d="M21 25H27V36L36 39V43H12V39L21 36Z"/>
+        <path fill="#ffda40" d="M10 5H38Q38 30 24 30Q10 30 10 5Z"/>
+        <path fill="#fff9b1" stroke="none" d="M24 9L26 14L32 15L28 19L29 24L24 21L19 24L20 19L16 15L22 14Z"/>
+      </svg><span>Best<strong id="best">0</strong></span></div>
+      <div><svg viewBox="0 0 48 48" fill="#fafaff" aria-hidden="true"><g transform="rotate(14 24 24)">
+        <rect x="5" y="7" width="38" height="38" rx="10" fill="#9195ef"/><rect x="5" y="4" width="38" height="37" rx="10"/>
+        <path d="M14 13h.1M24 23h.1M34 33h.1M14 33h.1M34 13h.1" stroke="#303376" stroke-width="6" stroke-linecap="round"/></g>
+      </svg><span>Rolls left<strong id="rolls">10</strong></span></div>
+    </section>
+    <nav aria-label="Game controls">
+      <button id="sound" aria-label="Sound" aria-pressed="true" title="Toggle sound">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 8H7L13 3V21L7 16H3Q2 16 2 15V9Q2 8 3 8Z"/>
+          <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+            <path class="waves" d="M16 8Q20 12 16 16M19 5Q26 12 19 19"/><path class="mute" d="M16 9L22 15M16 15L22 9"/>
+          </g>
+        </svg>
+      </button>
+      <button id="help" aria-label="How to play" title="How to play">?</button>
+    </nav>
+  </header>
+  <main>
+    <section class="board" aria-label="Star Hop board">
+      <div class="field">
+        <div class="orbit"></div>
+        <div class="dice" aria-hidden="true"><div class="cube"></div></div>
+        <button class="action" id="roll">Roll dice</button>
+        <div id="bonus" hidden></div>
+        <div id="gain" aria-hidden="true"></div>
       </div>
-    
-    <script type="module" src="/src/main.ts"></script>
-  </body>
+      <ol class="track"></ol>
+      <div class="player" aria-hidden="true"><div class="astronaut"></div></div>
+    </section>
+    <p id="hint">Press <kbd>Space</kbd> to roll</p>
+    <div role="status" class="sr"></div>
+  </main>
+  <dialog aria-labelledby="title">
+    <h2 id="title"></h2>
+    <div id="details"></div>
+    <button class="action" id="ok"></button>
+  </dialog>
+  <script type="module" src="/src/main.ts"></script>
+</body>
 </html>

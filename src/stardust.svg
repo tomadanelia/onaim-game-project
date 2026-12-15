@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 230">
+<g fill="#a39dff"><circle cx="80" cy="69" r="2"/><circle cx="115" cy="81" r="1"/><circle cx="213" cy="6" r="2"/><circle cx="32" cy="141" r="1.8"/><circle cx="240" cy="131" r="1.5"/><circle cx="316" cy="48" r="2.3"/><circle cx="355" cy="110" r="1.7"/><circle cx="369" cy="223" r="2"/><circle cx="73" cy="179" r="1.5"/><circle cx="14" cy="82" r="2"/><circle cx="142" cy="205" r="2"/><circle cx="302" cy="191" r="1.8"/></g>
+<defs><path id="s" d="M0 -11Q1 -1 9 0Q1 1 0 11Q-1 1 -9 0Q-1 -1 0 -11"/></defs>
+<use href="#s" fill="#ffe367" transform="translate(82 105) scale(1.15)"/>
+<use href="#s" fill="#ffe367" transform="translate(292 66) scale(.91)"/>
+<use href="#s" fill="#fff" transform="translate(121 36) scale(.68)"/>
+<use href="#s" fill="#b4acff" transform="translate(361 159) scale(.72)"/>
+</svg>

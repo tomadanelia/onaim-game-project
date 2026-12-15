@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180">
+<defs>
+<linearGradient id="s" x2=".26" y2="1"><stop stop-color="#fff"/><stop offset=".56" stop-color="#f4faff"/><stop offset=".74" stop-color="#c9e1ff"/><stop offset="1" stop-color="#788bda"/></linearGradient>
+<radialGradient id="v" cx=".58" cy=".47" r=".6"><stop stop-color="#091744"/><stop offset=".6" stop-color="#112761"/><stop offset=".84" stop-color="#1563b3"/><stop offset="1" stop-color="#38e4ff"/></radialGradient>
+</defs>
+<g stroke="#192158" stroke-width="4" stroke-linejoin="round">
+<path d="M42 108H27Q18 109 20 137L40 146Z" fill="#ffa42f"/>
+<path class="boot-left" d="M49 127L44 157Q39 173 62 172Q76 171 75 147L75 130Z" fill="url(#s)"/>
+<path class="boot-right" d="M84 130V147L90 164Q99 177 115 166Q123 159 110 147L105 126Z" fill="url(#s)"/>
+<g class="arm-left">
+<path d="M54 96Q23 108 23 133Q24 148 39 141L57 119Z" fill="url(#s)"/>
+<path d="M30 119L43 127" stroke="#ff8525" stroke-width="8"/>
+</g>
+<g class="arm-right">
+<path d="M100 94Q142 109 138 126Q127 144 103 121Z" fill="url(#s)"/>
+<path d="M118 129L129 112" stroke="#ff8525" stroke-width="8"/>
+</g>
+<path d="M52 96Q34 153 75 151Q121 153 105 94Z" fill="url(#s)"/>
+<rect x="62" y="110" width="33" height="23" rx="6" fill="#5271b7" stroke-width="3"/>
+<circle cx="72" cy="121" r="4" fill="#6ff" stroke="none"/><path d="M81 121H87" stroke="#ffb202"/>
+<path d="M43 38L31 11" stroke-width="6"/><circle cx="30" cy="12" r="9" fill="#ffb324"/>
+<rect x="111" y="51" width="34" height="40" rx="13" fill="#ff8e08"/>
+<path d="M18 70Q14 18 75 17Q134 15 137 67Q140 111 80 111Q20 111 18 70Z" fill="url(#s)"/>
+<rect x="11" y="52" width="22" height="39" rx="10" fill="#ffa617"/>
+<path d="M40 69Q39 37 84 36Q130 34 129 69Q129 98 84 98Q40 98 40 69Z" fill="url(#v)" stroke-width="6"/>
+</g>
+<path d="M52 60Q56 48 78 46M24 64V73" stroke="white" stroke-width="6" stroke-linecap="round" fill="none"/>
+<path d="M75 66V76M108 64V74" stroke="#51fff6" stroke-width="8" stroke-linecap="round"/>
+<path d="M87 78Q92 84 97 77" stroke="#51fff6" stroke-width="3" stroke-linecap="round" fill="none"/>
+<circle cx="28" cy="9" r="3" fill="#fff"/>
+</svg>
